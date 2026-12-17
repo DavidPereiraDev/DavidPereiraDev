@@ -1,8 +1,9 @@
 
+
 # David Pereira
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Building+projects+and+learning+every+day;Kaizen+%7C+%2B1%25+Every+Day" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Building+projects+and+learning+every+day;Turning+Ideas+Into+Software" />
 </p>
 
 <p align="center">
@@ -11,8 +12,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
-
----
 
 ## About Me
 
