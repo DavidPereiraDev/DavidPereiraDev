@@ -25,7 +25,7 @@ I'm a student passionate about software development, technology and creating use
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,java,cs,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,java,git,github,vscode" />
 </p>
 
 ## Featured Projects
