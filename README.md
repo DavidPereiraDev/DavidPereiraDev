@@ -1,16 +1,32 @@
 ## Hi there 👋
 
-<!--
-**DavidPereiraDev/DavidPereiraDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# David Pereira
 
-Here are some ideas to get you started:
+### Aspiring Software Developer | GPSI Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a student passionate about software development, technology and building useful applications.
+
+Currently focused on improving my programming skills and developing real-world projects.
+
+### Technologies & Tools
+
+- **Languages:** Python, JavaScript 
+- **Web:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+- **Currently learning:** Software Development, Databases and Backend Development
+
+### Featured Projects
+
+- **SCAMNYX:** Application designed to identify suspicious messages and URLs.
+- **DevPlace:** A social platform concept designed for developers.
+- **Python-Daily:** A collection of Python exercises and programming challenges.
+
+### Currently Working On
+
+- Improving my software development skills.
+- Building independent projects.
+- Learning new technologies and development practices.
+
+### Contact
+
+- GitHub: [@DavidPereiraDev](https://github.com/DavidPereiraDev)
