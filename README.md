@@ -47,9 +47,8 @@ I'm a student passionate about software development, technology and creating use
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DavidPereiraDev&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" width="100%">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DavidPereiraDev&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
 </p>
-
 
 ---
 
