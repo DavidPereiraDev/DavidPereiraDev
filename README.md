@@ -43,10 +43,11 @@ I'm a student passionate about software development, technology and creating use
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavidPereiraDev&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
+
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DavidPereiraDev&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DavidPereiraDev&bg_color=1a1b27&color=70a5fd&line=38bdf8&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
 </p>
 
 ---
